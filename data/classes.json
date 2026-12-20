@@ -1,11 +1,374 @@
 {
   "version": "1",
-  "updated_at": "2026-12-20T16:20:43",
+  "updated_at": "2026-12-20T18:22:47",
   "classes": [
+    {
+      "job": "wiki-352950",
+      "name": "神炮王",
+      "group": "冒险家",
+      "category": "海盗",
+      "icon": "data/icons/wiki-352950.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-352941",
+      "name": "船长",
+      "group": "冒险家",
+      "category": "海盗",
+      "icon": "data/icons/wiki-352941.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350926",
+      "name": "冲锋队长",
+      "group": "冒险家",
+      "category": "海盗",
+      "icon": "data/icons/wiki-350926.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350337",
+      "name": "英雄",
+      "group": "冒险家",
+      "category": "战士",
+      "icon": "data/icons/wiki-350337.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350319",
+      "name": "黑骑士",
+      "group": "冒险家",
+      "category": "战士",
+      "icon": "data/icons/wiki-350319.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350335",
+      "name": "圣骑士",
+      "group": "冒险家",
+      "category": "战士",
+      "icon": "data/icons/wiki-350335.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350910",
+      "name": "神射手",
+      "group": "冒险家",
+      "category": "弓箭手",
+      "icon": "data/icons/wiki-350910.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350901",
+      "name": "箭神",
+      "group": "冒险家",
+      "category": "弓箭手",
+      "icon": "data/icons/wiki-350901.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350791",
+      "name": "古迹猎人",
+      "group": "冒险家",
+      "category": "弓箭手",
+      "icon": "data/icons/wiki-350791.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350723",
+      "name": "主教",
+      "group": "冒险家",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-350723.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-345079",
+      "name": "魔导师(火,毒)",
+      "group": "冒险家",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-345079.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350712",
+      "name": "魔导师(冰,雷)",
+      "group": "冒险家",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-350712.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350363",
+      "name": "暗影双刀",
+      "group": "冒险家",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-350363.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350345",
+      "name": "隐士",
+      "group": "冒险家",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-350345.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350355",
+      "name": "侠盗",
+      "group": "冒险家",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-350355.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353392",
+      "name": "米哈尔",
+      "group": "冒险骑士团",
+      "category": "战士",
+      "icon": "data/icons/wiki-353392.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353399",
+      "name": "魂骑士",
+      "group": "冒险骑士团",
+      "category": "战士",
+      "icon": "data/icons/wiki-353399.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353424",
+      "name": "夜行者",
+      "group": "冒险骑士团",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-353424.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353415",
+      "name": "炎术士",
+      "group": "冒险骑士团",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-353415.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353406",
+      "name": "风灵使者",
+      "group": "冒险骑士团",
+      "category": "弓箭手",
+      "icon": "data/icons/wiki-353406.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353431",
+      "name": "奇袭者",
+      "group": "冒险骑士团",
+      "category": "海盗",
+      "icon": "data/icons/wiki-353431.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353010",
+      "name": "隐月",
+      "group": "英雄",
+      "category": "海盗",
+      "icon": "data/icons/wiki-353010.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353002",
+      "name": "幻影",
+      "group": "英雄",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-353002.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353000",
+      "name": "双弩精灵",
+      "group": "英雄",
+      "category": "弓箭手",
+      "icon": "data/icons/wiki-353000.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-352992",
+      "name": "夜光法师",
+      "group": "英雄",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-352992.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-352978",
+      "name": "龙神",
+      "group": "英雄",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-352978.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-352969",
+      "name": "战神",
+      "group": "英雄",
+      "category": "战士",
+      "icon": "data/icons/wiki-352969.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353530",
+      "name": "尖兵",
+      "group": "反抗者",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-353530.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353514",
+      "name": "机械师",
+      "group": "反抗者",
+      "category": "海盗",
+      "icon": "data/icons/wiki-353514.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353512",
+      "name": "豹弩游侠",
+      "group": "反抗者",
+      "category": "弓箭手",
+      "icon": "data/icons/wiki-353512.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353503",
+      "name": "爆破手",
+      "group": "反抗者",
+      "category": "战士",
+      "icon": "data/icons/wiki-353503.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353488",
+      "name": "唤灵斗师",
+      "group": "反抗者",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-353488.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353486",
+      "name": "恶魔猎手",
+      "group": "反抗者",
+      "category": "战士",
+      "icon": "data/icons/wiki-353486.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-353478",
+      "name": "恶魔复仇者",
+      "group": "反抗者",
+      "category": "战士",
+      "icon": "data/icons/wiki-353478.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350213",
+      "name": "爆莉萌天使",
+      "group": "诺巴族",
+      "category": "海盗",
+      "icon": "data/icons/wiki-350213.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350202",
+      "name": "狂龙战士",
+      "group": "诺巴族",
+      "category": "战士",
+      "icon": "data/icons/wiki-350202.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350190",
+      "name": "魔链影士",
+      "group": "诺巴族",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-350190.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350011",
+      "name": "炼狱黑客",
+      "group": "诺巴族",
+      "category": "弓箭手",
+      "icon": "data/icons/wiki-350011.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-352961",
+      "name": "影魂异人",
+      "group": "翼人族",
+      "category": "海盗",
+      "icon": "data/icons/wiki-352961.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350249",
+      "name": "圣晶使徒",
+      "group": "翼人族",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-350249.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350626",
+      "name": "飞刃沙士",
+      "group": "翼人族",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-350626.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-349997",
+      "name": "御剑骑士",
+      "group": "翼人族",
+      "category": "战士",
+      "icon": "data/icons/wiki-349997.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-383499",
+      "name": "莲",
+      "group": "阿尼玛族",
+      "category": "战士",
+      "icon": "data/icons/wiki-383499.png",
+      "has_data": false
+    },
+    {
+      "job": "wiki-350064",
+      "name": "虎影",
+      "group": "阿尼玛族",
+      "category": "飞侠",
+      "icon": "data/icons/wiki-350064.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-349500",
+      "name": "元素师",
+      "group": "阿尼玛族",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-349500.jpg",
+      "has_data": false
+    },
     {
       "job": "Kanna",
       "name": "阴阳师",
-      "group": "法师",
+      "group": "晓之阵",
+      "category": "魔法师",
+      "icon": "data/icons/Kanna.jpg",
+      "has_data": true,
       "type": "爆发职业",
       "type_desc": "短时间内造成大量输出，DPS波动大，前期输出远超后期",
       "stats": {
@@ -213,6 +576,14 @@
         "ocr_errors": 0,
         "generated_at": "2026-12-20T16:20:43"
       }
+    },
+    {
+      "job": "wiki-349574",
+      "name": "剑豪",
+      "group": "晓之阵",
+      "category": "战士",
+      "icon": "data/icons/wiki-349574.jpg",
+      "has_data": false
     }
   ]
 }
