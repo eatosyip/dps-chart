@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "updated_at": "2026-12-21T12:30:16",
+  "updated_at": "2026-12-21T12:32:25",
   "classes": [
     {
       "job": "wiki-352950",
@@ -599,6 +599,14 @@
       "group": "神之子",
       "category": "战士",
       "icon": "data/icons/wiki-353560.jpg",
+      "has_data": false
+    },
+    {
+      "job": "wiki-358299",
+      "name": "琳",
+      "group": "江湖",
+      "category": "魔法师",
+      "icon": "data/icons/wiki-358299.jpg",
       "has_data": false
     }
   ]
